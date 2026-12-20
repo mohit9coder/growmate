@@ -1,0 +1,6 @@
+# Growmate is a single, self-contained static HTML page (inline CSS and JS,
+# no framework, no package.json, no dependencies). The page's file name is not
+# index.html, so the build copies it into `dist/index.html` so it is served at "/".
+[build]
+  command = "mkdir -p dist && cp Growmate*.html dist/index.html"
+  publish = "dist"
