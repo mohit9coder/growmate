@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Growmate by Orbital AI Labs – Upgrade your business with AI</title>
+<meta name="claude:search" content="One-page website for Growmate by Orbital AI Labs, an agency that upgrades local businesses with a website, AI chatbot, online booking and WhatsApp automation. The hero shows a day's appointment book filling up slot by slot on its own. Pine green, marigold and mint design with pricing tiers, a before-and-after comparison, FAQ and a WhatsApp contact button.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap">
+<style>
+:root{
+  --bg:#EEF3F1;--surface:#FFFFFF;--ink:#0B2B22;--muted:#4C6860;--line:#CBD9D3;
+  --pine:#0B3D2E;--on-pine:#EAF4EF;--fern:#14876A;--sun:#F2B84B;
+  --head:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#08140F;--surface:#0F2119;--ink:#E6F1EC;--muted:#9DB5AD;--line:#22403A;--fern:#2FB58E}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#08140F;--surface:#0F2119;--ink:#E6F1EC;--muted:#9DB5AD;--line:#22403A;--fern:#2FB58E}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body);-webkit-text-size-adjust:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.05}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:800;letter-spacing:-.025em;margin-bottom:14px}
+h3{font-size:1.25rem;font-weight:600;line-height:1.2}
+p{margin:0 0 14px}a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn{display:inline-block;background:var(--fern);color:#fff;font-weight:600;text-decoration:none;padding:14px 24px;border-radius:12px;border:1.5px solid var(--fern)}
+.btn:hover{filter:brightness(1.1)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--pine)}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}
+.pine{background:var(--pine);color:var(--on-pine)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0}
+.logo{font-family:var(--head);font-weight:800;font-size:1.45rem;text-decoration:none;letter-spacing:-.02em}
+.logo small{font-family:var(--body);font-weight:500;font-size:.72rem;letter-spacing:0;opacity:.75;margin-left:6px}
+.navlinks{display:flex;gap:4px}
+.navlinks a{text-decoration:none;font-weight:500;padding:8px 13px;border-radius:8px;white-space:nowrap}
+.navlinks a:hover{background:rgba(255,255,255,.12)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:44px 0 88px}
+.hero .lead{font-size:1.2rem;max-width:30em;margin:22px 0 28px;opacity:.9}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.book{background:var(--on-pine);color:var(--pine);border-radius:22px;padding:20px 20px 16px}
+.bhead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.bhead b{font-family:var(--head);font-size:1.3rem}
+.bhead span{font-size:.9rem;font-weight:600;color:var(--fern)}
+.who3{margin:0 0 8px;font-weight:600;font-size:.9rem;color:var(--muted)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{font:inherit;font-weight:600;font-size:.9rem;border:1.5px solid rgba(11,61,46,.25);background:transparent;color:var(--pine);padding:7px 14px;border-radius:999px;cursor:pointer}
+.tabs button.on{background:var(--pine);color:var(--on-pine);border-color:var(--pine)}
+.slot{display:grid;grid-template-columns:5.2rem 1fr auto;align-items:center;min-height:3.4rem;border-top:1.5px solid rgba(11,61,46,.16);padding:6px 0}
+.slot time{font-weight:600;font-size:.95rem}
+.slot .open,.slot .who{grid-column:2;grid-row:1;transition:opacity .4s}
+.slot .open{color:rgba(11,61,46,.4)}
+.slot .who{font-weight:600;opacity:0;background:var(--sun);padding:8px 12px;border-radius:8px;justify-self:start}
+.slot em{grid-column:3;font-style:normal;font-size:.8rem;color:var(--muted);opacity:0;transition:opacity .4s .2s;padding-left:8px}
+.slot.on .open{opacity:0}.slot.on .who,.slot.on em{opacity:1}
+.qs{margin-top:14px;padding-top:12px;border-top:1.5px solid rgba(11,61,46,.16)}
+.qs b{display:block;font-size:.9rem;margin-bottom:8px}
+.qs ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.qs li{font-size:.85rem;background:#fff;color:var(--pine);border-radius:999px;padding:6px 12px}
+.bfoot{margin:12px 0 0;font-size:.92rem;color:var(--muted)}
+section{padding:84px 0}
+.rows{margin-top:28px;border-top:1.5px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 1.5fr;gap:28px;padding:22px 0;border-bottom:1.5px solid var(--line)}
+.row h3{font-family:var(--head);font-weight:800;font-size:clamp(1.3rem,2.6vw,1.8rem);letter-spacing:-.02em}
+.row p{color:var(--muted);margin:0;max-width:34em}
+.band{background:var(--sun);color:var(--pine);padding:72px 0}
+.band p{font-family:var(--head);font-weight:800;font-size:clamp(1.7rem,4.6vw,3.2rem);letter-spacing:-.03em;line-height:1.12;margin:0;max-width:20em}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.ba>div{padding:30px;border-radius:20px;background:var(--surface)}
+.ba .with{background:var(--pine);color:var(--on-pine)}
+.ba h3{font-family:var(--head);font-weight:800;font-size:1.6rem;margin-bottom:14px}
+.ba ul{margin:0;padding-left:20px}.ba li{margin-bottom:10px}
+.tiers{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:16px;align-items:end;margin-top:28px}
+.tier{background:var(--surface);border:1.5px solid var(--line);border-radius:18px;padding:26px}
+.tier.pick{background:var(--pine);color:var(--on-pine);border-color:var(--pine);padding:36px 28px}
+.price{font-family:var(--head);font-size:2.5rem;font-weight:800;letter-spacing:-.03em;margin:10px 0 14px}
+.price small{font-family:var(--body);font-size:.9rem;font-weight:400;opacity:.7;letter-spacing:0}
+.tier ul{padding-left:18px;margin:0 0 22px}.tier li{margin-bottom:6px}
+.note{margin-top:22px;color:var(--muted);font-size:.95rem;max-width:40em}
+.steps{list-style:none;margin:30px 0 0;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.steps li{counter-increment:s;border-top:4px solid var(--sun);padding-top:14px}
+.steps li::before{content:"Step " counter(s);display:block;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.steps p{color:var(--muted);margin:8px 0 0}
+details{border-bottom:1.5px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;list-style:none;font-size:1.1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin:10px 0 0;max-width:42em}
+.cta{padding:92px 0}
+.cta .who2{max-width:34em;margin:0 0 30px}
+.cta .who2 p{margin:0;font-size:1rem;max-width:none}
+.cta .who2 b{display:block;font-family:var(--head);font-size:1.1rem;margin-bottom:4px}
+@media (max-width:860px){.cta .who2{grid-template-columns:1fr;gap:18px}}
+.cta p{max-width:30em;font-size:1.2rem;margin:18px 0 28px;opacity:.9}
+.demo{display:flex;gap:10px;flex-wrap:wrap;max-width:46em}
+.demo input{flex:1 1 200px;font:inherit;padding:14px 16px;border-radius:12px;border:1.5px solid transparent;background:#fff;color:var(--pine)}
+.demo input::placeholder{color:#6B8078}
+.demo .btn{cursor:pointer;font:inherit;font-weight:600}
+.cta p.demomsg{font-size:.95rem;margin:12px 0 0;min-height:1.5em;max-width:46em}
+footer{padding:26px 0 40px;font-size:.9rem;color:var(--muted)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+@media (max-width:860px){
+  .hero,.ba,.tiers,.steps,.row{grid-template-columns:1fr}
+  .hero{gap:34px;padding-bottom:60px}.row{gap:6px}
+  nav{flex-wrap:wrap}.navlinks{order:3;width:100%;overflow-x:auto}
+  section{padding:60px 0}
+}
+@media (prefers-reduced-motion:reduce){.slot .open,.slot .who,.slot em{transition:none}}
+</style>
+</head>
+<body>
+<div class="pine" id="top"><div class="wrap">
+  <nav>
+    <a class="logo" href="#top">Growmate<small>by Orbital AI Labs</small></a>
+    <div class="navlinks"><a href="#build">Features</a><a href="#why">Why Growmate</a><a href="#pricing">Pricing</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+    <a class="btn sun" href="#contact" style="padding:10px 18px">Free demo</a>
+  </nav>
+  <header class="hero">
+    <div>
+      <h1>Upgrade your business. Let AI fill the calendar.</h1>
+      <p class="lead">Websites, smart chatbots, online booking and WhatsApp automation that answer clients and customers and follow up, even when you’re busy or asleep.</p>
+      <div class="actions">
+        <a class="btn sun" href="#contact">Book a free demo</a>
+        <a class="btn line" href="#pricing">See pricing</a>
+      </div>
+    </div>
+    <div class="book" aria-label="Example appointment book filling up automatically">
+      <p class="who3">Some of our customers</p>
+      <div class="tabs"><button class="on" data-t="clinic">Clinic</button><button data-t="law">Law firm</button><button data-t="salon">Salon</button><button data-t="turf">Sports turf</button></div>
+      <div class="bhead"><b id="bname"></b><span id="count"></span></div>
+      <div id="slots"></div>
+      <p class="bfoot">Filled automatically while the owner was busy. Pick another customer to see theirs.</p>
+    </div>
+  </header>
+</div></div>
+
+<section id="build"><div class="wrap">
+  <h2>What we build</h2>
+  <p style="color:var(--muted);max-width:34em">Technology that does the repetitive work, so you can spend your time on customers and craft.</p>
+  <div class="rows">
+    <div class="row"><h3>Websites that win customers</h3><p>Fast, mobile-first pages with your services, prices, photos and a clear way to book.</p></div>
+    <div class="row"><h3>AI chatbots</h3><p>Trained on your own FAQs. They answer at any hour and hand over to you when they’re unsure.</p></div>
+    <div class="row"><h3>Booking and payments</h3><p>Customers pick a slot for an appointment or consultation and pay an advance by UPI, so empty slots and no-shows drop.</p></div>
+    <div class="row"><h3>WhatsApp automation</h3><p>Confirmations, reminders, offers and review requests sent in the app customers already use.</p></div>
+    <div class="row"><h3>Workflow automation</h3><p>Lead sorting, invoices, reports and follow-ups that used to eat your evenings.</p></div>
+  </div>
+</div></section>
+
+<div class="band"><div class="wrap">
+  <p>Our customers include doctors, lawyers, accountants and consultants, as well as clinics, coaching centres, salons, gyms, sports turfs, photographers, restaurants and many more.</p>
+</div></div>
+
+<section id="why"><div class="wrap">
+  <h2>Why Growmate</h2>
+  <div class="ba">
+    <div><h3>Without it</h3><ul><li>Calls and DMs go unanswered after hours</li><li>Customers forget their appointments</li><li>You type the same replies all day</li><li>You can’t tell where bookings come from</li></ul></div>
+    <div class="with"><h3>With Growmate</h3><ul><li>Every enquiry gets an instant answer</li><li>Automatic reminders keep slots filled</li><li>The chatbot handles the repeat questions</li><li>A monthly report shows what is working</li></ul></div>
+  </div>
+</div></section>
+
+<section id="pricing" style="background:var(--surface)"><div class="wrap">
+  <h2>Pricing</h2>
+  <p style="color:var(--muted);margin:0">One-time setup, then an optional monthly plan for hosting, fixes and updates.</p>
+  <div class="tiers">
+    <div class="tier"><h3>Starter</h3><div class="price">₹4,999 <small>setup</small></div>
+      <ul><li>Website</li><li>WhatsApp chat button</li><li>FAQ chatbot</li><li>Google Maps listing</li></ul>
+      <a class="btn line" data-wa="Hi, I’m interested in the Starter plan." href="#contact">Choose Starter</a></div>
+    <div class="tier pick"><h3>Growth</h3><div class="price">₹9,999 <small>setup</small></div>
+      <ul><li>Everything in Starter</li><li>Online booking calendar</li><li>WhatsApp confirmations and reminders</li><li>Review requests</li></ul>
+      <a class="btn sun" data-wa="Hi, I’m interested in the Growth plan." href="#contact">Choose Growth</a></div>
+    <div class="tier"><h3>Pro</h3><div class="price">₹19,999 <small>setup</small></div>
+      <ul><li>Everything in Growth</li><li>Online payments and deposits</li><li>Customer list and offer messages</li><li>Monthly report dashboard</li></ul>
+      <a class="btn line" data-wa="Hi, I’m interested in the Pro plan." href="#contact">Choose Pro</a></div>
+  </div>
+  <p class="note">Monthly care plan from ₹999 covers hosting, small changes, fixes and your monthly report. Prices are a starting point and depend on your needs.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Tell us about your business</h3><p>Services, prices, timings and the questions customers ask most.</p></li>
+    <li><h3>We build it</h3><p>Website, booking and WhatsApp messages set up in a few days.</p></li>
+    <li><h3>You test it</h3><p>Make a test booking yourself and ask for any changes.</p></li>
+    <li><h3>Go live</h3><p>Share the link on WhatsApp, Instagram and Google.</p></li>
+  </ol>
+</div></section>
+
+<section id="faq" style="background:var(--surface)"><div class="wrap">
+  <h2>Common questions</h2>
+  <details><summary>Do I need any technical knowledge?</summary><p>No. We set everything up and you manage bookings from your phone.</p></details>
+  <details><summary>What if the chatbot doesn’t know the answer?</summary><p>It says so and passes the customer to you on WhatsApp. It never guesses prices or makes promises for you.</p></details>
+  <details><summary>Is my clients’ information safe?</summary><p>We collect only what a booking needs, such as name, phone number and time. Sensitive details like medical or legal facts should stay out of the chatbot, and we set it up that way.</p></details>
+  <details><summary>Can I change things later?</summary><p>Yes. Prices, timings, services and photos can be updated any time, and the monthly plan covers changes.</p></details>
+  <details><summary>How soon can I start?</summary><p>Most Starter and Growth setups are ready within a few days of getting your details.</p></details>
+</div></section>
+
+<div class="pine cta" id="contact"><div class="wrap">
+  <h2>Ready to upgrade your business?</h2>
+  <p>Email us and we’ll show you a demo made for your type of business, with no obligation.</p>
+  <div class="who2"><p><b>What we set up</b>Websites, AI chatbots, online booking, payments, WhatsApp reminders, workflow automation and more.</p></div>
+  <form class="demo" id="demo" novalidate>
+    <input type="email" id="dEmail" placeholder="Your email" autocomplete="email" aria-label="Your email">
+    <input type="tel" id="dPhone" placeholder="Your phone number" autocomplete="tel" aria-label="Your phone number">
+    <button class="btn sun" type="submit">Get my free demo</button>
+  </form>
+  <p class="demomsg" id="demoMsg" role="status"></p>
+</div></div>
+
+<footer><div class="wrap foot"><span>Growmate by Orbital AI Labs – technology and AI for local businesses and service providers</span><a class="btn" data-wa="Hi, I’d like to ask about Growmate." href="#contact">Email us</a></div></footer>
+
+<script>
+// Change this to your email address.
+var EMAIL = "contact.growmates@gmail.com";
+document.querySelectorAll("[data-wa]").forEach(function(a){
+  a.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Growmate enquiry") + "&body=" + encodeURIComponent(a.getAttribute("data-wa"));
+});
+var DATA={
+clinic:{n:"Dr. Sharma’s Clinic",s:[["10:00 am","Riya, check-up","WhatsApp"],["10:00 am","Aman, follow-up","website"],["11:30 am","Neha, consultation","chatbot"],["11:30 am","Karan, check-up","WhatsApp"],["4:00 pm","Pooja, blood test","website"],["5:00 pm","Sameer, follow-up","chatbot"]]},
+law:{n:"Mehta & Associates",s:[["10:00 am","Riya, property advice","WhatsApp"],["11:00 am","Aman, contract review","website"],["12:00 pm","Neha, family matter","chatbot"],["2:30 pm","Karan, case follow-up","WhatsApp"],["4:00 pm","Pooja, legal notice","website"],["5:00 pm","Sameer, consultation","chatbot"]]},
+salon:{n:"Glow Salon",s:[["10:00 am","Riya, haircut","WhatsApp"],["11:00 am","Aman, beard trim","website"],["12:30 pm","Neha, facial","chatbot"],["2:00 pm","Karan, haircut","WhatsApp"],["4:00 pm","Pooja, hair spa","website"],["5:30 pm","Sameer, haircut","chatbot"]]},
+turf:{n:"Greenfield Sports Turf",s:[["6:00 am","Rahul’s team, 1 hour","WhatsApp"],["7:00 am","Aman, 1 hour","website"],["6:00 pm","Karan’s team, 1 hour","chatbot"],["7:00 pm","Neha, 1 hour","WhatsApp"],["8:00 pm","Sameer’s team, 2 hours","website"],["10:00 pm","Pooja, 1 hour","chatbot"]]}
+};
+var box=document.getElementById("slots"),cnt=document.getElementById("count"),nm=document.getElementById("bname"),timers=[];
+var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function show(key){
+  timers.forEach(clearTimeout);timers=[];
+  var d=DATA[key];nm.textContent=d.n;
+  box.innerHTML=d.s.map(function(x){return '<div class="slot"><time>'+x[0]+'</time><span class="open">Open</span><span class="who">'+x[1]+'</span><em>via '+x[2]+'</em></div>';}).join("");
+  var sl=box.querySelectorAll(".slot");cnt.textContent="0 of "+sl.length+" filled";
+  sl.forEach(function(el,k){
+    function f(){el.classList.add("on");cnt.textContent=(k+1)+" of "+sl.length+" filled";}
+    if(reduce){f();}else{timers.push(setTimeout(f,700+k*650));}
+  });
+}
+document.querySelectorAll(".tabs button").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelectorAll(".tabs button").forEach(function(x){x.classList.remove("on");});
+    b.classList.add("on");show(b.getAttribute("data-t"));
+  });
+});
+show("clinic");
+document.getElementById("demo").addEventListener("submit",function(e){
+  e.preventDefault();
+  var em=document.getElementById("dEmail").value.trim(),ph=document.getElementById("dPhone").value.trim(),msg=document.getElementById("demoMsg");
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){msg.textContent="Enter a valid email address.";return;}
+  if(ph.replace(/\D/g,"").length<10){msg.textContent="Enter a phone number with at least 10 digits.";return;}
+  var body="Hi, I’d like a free demo for my business.\n\nMy email: "+em+"\nMy phone: "+ph;
+  var a=document.createElement("a");
+  a.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Free demo request")+"&body="+encodeURIComponent(body);
+  document.body.appendChild(a);a.click();a.remove();
+  msg.textContent="Your email app should open with the message ready. Press send to finish. If it didn’t open, email "+EMAIL+" with your number.";
+});
+</script>
+</body>
+</html>
